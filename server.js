@@ -16,5 +16,5 @@ app.get('*', (_req, res) => {
 });
 
 app.listen(PORT, HOST, () => {
-  console.log(`LearnCast Hub server listening on http://${HOST}:${PORT}`);
+  console.log(`Research Hub server listening on http://${HOST}:${PORT}`);
 });
