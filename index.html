@@ -1,0 +1,2309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LearnCast Hub – Your Academic Partner</title>
+<link rel="icon" type="image/jpeg" href="/assets/images/learncast-logo.jpg">
+<link rel="shortcut icon" type="image/jpeg" href="/assets/images/learncast-logo.jpg">
+<link rel="apple-touch-icon" href="/assets/images/learncast-logo.jpg">
+<meta name="description" content="Academic research assistance from undergraduate to PhD level — project proposals, complete Chapter 1 to 5 projects, data analysis, assignments, data entry, and website development across Nigeria.">
+<meta property="og:title" content="LearnCast Hub – Academic Research Partner">
+<meta property="og:description" content="Academic research assistance from undergraduate to PhD level — project proposals, complete Chapter 1 to 5 projects, data analysis, assignments, data entry, and website development across Nigeria.">
+<meta property="og:image" content="/assets/images/learncast-logo.jpg">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+  :root {
+    color-scheme: light;
+    --bg: #d9deca;
+    --bg2: #cfd5be;
+    --surface: #ffffff;
+    --surface2: #f4f5ef;
+    --surface3: #e3e6d8;
+    --panel: #e6e8dc;
+    --border: #b8bda7;
+    --border-strong: #8d937b;
+    --text: #15171a;
+    --text-soft: #2e312b;
+    --muted: #4b4f45;
+    --accent: #e89b24;
+    --accent-hover: #f2a830;
+    --accent-shadow: #a6690c;
+    --accent-ink: #15171a;
+    --accent-text-dark: #9c620a;
+    --accent2: #2563eb;
+    --accent2-wash: rgba(86, 152, 247, 0.34);
+    --accent3: #9d17d8;
+    --accent3-wash: rgba(157, 23, 216, 0.12);
+    --marker-yellow: rgba(244, 196, 68, 0.44);
+    --marker-yellow-soft: rgba(244, 196, 68, 0.24);
+    --marker-yellow-border: #cfa73e;
+    --marker-ink: #15171a;
+    --green: #2f7d32;
+    --green-shadow: #1e5420;
+    --grad1: linear-gradient(135deg, #e89b24, #2563eb);
+    --grad2: linear-gradient(135deg, #2563eb, #9d17d8);
+    --nav-bg: rgba(224, 228, 212, 0.94);
+    --nav-bg-scrolled: rgba(215, 220, 200, 0.98);
+    --input-bg: #ffffff;
+    --input-border: #b0b69f;
+    --input-text: #15171a;
+    --overlay-bg: rgba(21, 23, 26, 0.48);
+    --hover-subtle: rgba(21, 23, 26, 0.05);
+    --hover-med: rgba(21, 23, 26, 0.1);
+    --border-soft: #b8bda7;
+    --muted-link: #3f433a;
+    --muted-link-hover: #15171a;
+    --hamburger-color: #15171a;
+    --accent-subtle: rgba(244, 196, 68, 0.24);
+    --accent-border: #cfa73e;
+    --btn-outline-border: #b0b69f;
+    --partners-color: #464a40;
+    --partners-hover: #15171a;
+    --chat-input-bg: #ffffff;
+    --theme-btn-bg: #f4f5ef;
+    --shadow-card: 0 4px 0 #b8bda7;
+    --shadow-card-hover: 0 6px 0 #8d937b;
+    --shadow-panel: 0 8px 0 rgba(21, 23, 26, 0.08), 0 18px 40px rgba(21, 23, 26, 0.08);
+    --dot-color: rgba(63, 73, 50, 0.16);
+    --body-tint: linear-gradient(180deg, rgba(255, 255, 255, 0.22) 0%, rgba(169, 184, 146, 0.18) 100%);
+    --logo-border: #15171a;
+    --logo-shadow: #15171a;
+    --logo-ring: rgba(255, 255, 255, 0.9);
+    --canvas-opacity: 0.15;
+    --canvas-filter: saturate(0.28) sepia(0.32) contrast(0.9);
+    --blob-opacity: 0.16;
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 14px;
+  }
+
+  html.dark-mode {
+    color-scheme: dark;
+    --bg: #141612;
+    --bg2: #1a1d17;
+    --surface: #232720;
+    --surface2: #191c16;
+    --surface3: #1e211b;
+    --panel: #1d201a;
+    --border: #373d31;
+    --border-strong: #535c49;
+    --text: #f2f3ec;
+    --text-soft: #d5d9cb;
+    --muted: #a8b09d;
+    --accent: #f0a42a;
+    --accent-hover: #f7b340;
+    --accent-shadow: #9a6209;
+    --accent-ink: #15171a;
+    --accent-text-dark: #f7c95c;
+    --accent2: #7db4ff;
+    --accent2-wash: rgba(59, 130, 246, 0.28);
+    --accent3: #c084fc;
+    --accent3-wash: rgba(192, 132, 252, 0.16);
+    --marker-yellow: rgba(244, 196, 68, 0.22);
+    --marker-yellow-soft: rgba(244, 196, 68, 0.11);
+    --marker-yellow-border: #a68224;
+    --marker-ink: #fcd97a;
+    --green: #388e3c;
+    --green-shadow: #1b4d1e;
+    --nav-bg: rgba(20, 22, 18, 0.92);
+    --nav-bg-scrolled: rgba(20, 22, 18, 0.98);
+    --input-bg: #161914;
+    --input-border: #424a3b;
+    --input-text: #f2f3ec;
+    --overlay-bg: rgba(0, 0, 0, 0.72);
+    --hover-subtle: rgba(255, 255, 255, 0.06);
+    --hover-med: rgba(255, 255, 255, 0.12);
+    --border-soft: #3d4436;
+    --muted-link: #b8bfb0;
+    --muted-link-hover: #f2f3ec;
+    --hamburger-color: #f2f3ec;
+    --accent-subtle: rgba(244, 196, 68, 0.14);
+    --accent-border: #a68224;
+    --btn-outline-border: #4c5544;
+    --partners-color: #b4bca9;
+    --partners-hover: #f2f3ec;
+    --chat-input-bg: #161914;
+    --theme-btn-bg: #232720;
+    --shadow-card: 0 4px 0 #0c0e0b;
+    --shadow-card-hover: 0 6px 0 #090a08;
+    --shadow-panel: 0 8px 0 rgba(0, 0, 0, 0.35), 0 18px 40px rgba(0, 0, 0, 0.35);
+    --dot-color: rgba(210, 220, 190, 0.1);
+    --body-tint: linear-gradient(180deg, rgba(255, 255, 255, 0.02) 0%, rgba(0, 0, 0, 0.28) 100%);
+    --logo-border: #f0a42a;
+    --logo-shadow: #090a08;
+    --logo-ring: rgba(240, 164, 42, 0.22);
+    --canvas-opacity: 0.22;
+    --canvas-filter: saturate(0.5);
+    --blob-opacity: 0.14;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background-color: var(--bg);
+    background-image:
+      radial-gradient(var(--dot-color) 1.15px, transparent 1.15px),
+      var(--body-tint);
+    background-size: 24px 24px, 100% 100%;
+    color: var(--text);
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.55;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    transition: background-color .25s ease, color .25s ease;
+  }
+
+  /* ── CANVAS BG (subtle sage paper texture) ── */
+  #bg-canvas {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    opacity: var(--canvas-opacity);
+    filter: var(--canvas-filter);
+    transition: opacity .25s ease;
+  }
+
+  /* ── NAV (clean flat sage top bar) ── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding: 0.8rem 2.5rem;
+    background: var(--nav-bg);
+    backdrop-filter: blur(12px);
+    border-bottom: 1.5px solid var(--border);
+    transition: background .2s ease, border-color .2s ease, box-shadow .2s ease;
+  }
+
+  nav.scrolled {
+    background: var(--nav-bg-scrolled);
+    border-bottom-color: var(--border-strong);
+    box-shadow: 0 3px 0 rgba(0, 0, 0, 0.1);
+  }
+
+  .logo {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.22rem;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    gap: .7rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .logo > span > span {
+    color: var(--marker-ink) !important;
+    background: var(--marker-yellow);
+    padding: 0.06em 0.3em;
+    border-radius: 4px;
+    margin-left: 0.12em;
+  }
+
+  .logo-icon {
+    width: 40px; height: 40px;
+    background: var(--accent);
+    border: 2px solid var(--logo-border);
+    box-shadow: 2px 3px 0 var(--logo-shadow), 0 0 0 3px var(--logo-ring);
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1rem;
+    flex-shrink: 0;
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+
+  .logo:hover .logo-icon {
+    transform: translate(-1px, -1px);
+    box-shadow: 3px 4px 0 var(--logo-shadow), 0 0 0 3px var(--logo-ring);
+  }
+
+  .logo-icon img,
+  .modal-logo .icon img,
+  .chat-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 1.85rem;
+    list-style: none;
+    align-items: center;
+  }
+
+  .nav-links a {
+    color: var(--muted-link);
+    text-decoration: none;
+    font-size: .9rem;
+    font-weight: 600;
+    white-space: nowrap;
+    padding: 0.25rem 0.15rem;
+    border-bottom: 2px solid transparent;
+    transition: color .15s ease, border-color .15s ease;
+  }
+
+  .nav-links a:hover {
+    color: var(--text);
+    border-bottom-color: var(--accent);
+  }
+
+  .nav-cta {
+    display: flex;
+    gap: .65rem;
+    align-items: center;
+    flex-shrink: 0;
+  }
+
+  /* ── TACTILE STAMP BUTTONS ── */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .45rem;
+    padding: .62rem 1.3rem;
+    border-radius: var(--radius-sm);
+    font-size: .875rem;
+    font-weight: 700;
+    line-height: 1.2;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: transform .12s ease, box-shadow .12s ease, background-color .15s ease, border-color .15s ease;
+    text-decoration: none;
+    border: 1.5px solid transparent;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  .btn:focus-visible,
+  .theme-toggle:focus-visible,
+  .chat-btn:focus-visible,
+  .chat-send:focus-visible,
+  .form-submit:focus-visible,
+  .modal-close:focus-visible,
+  .chat-quick-btn:focus-visible {
+    outline: 2px solid var(--accent2);
+    outline-offset: 2px;
+  }
+
+  .btn-ghost {
+    background: var(--surface);
+    color: var(--text);
+    border: 1.5px solid var(--border);
+    box-shadow: 0 3px 0 var(--border);
+  }
+
+  .btn-ghost:hover {
+    background: var(--surface2);
+    border-color: var(--border-strong);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 0 var(--border-strong);
+  }
+
+  .btn-ghost:active {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 var(--border-strong);
+  }
+
+  .btn-primary {
+    background: var(--accent);
+    color: var(--accent-ink);
+    border: 1.5px solid var(--accent-shadow);
+    box-shadow: 0 3px 0 var(--accent-shadow);
+  }
+
+  html.light-mode .btn-primary { color: var(--accent-ink); }
+
+  .btn-primary:hover {
+    background: var(--accent-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 0 var(--accent-shadow);
+  }
+
+  .btn-primary:active {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 var(--accent-shadow);
+  }
+
+  .btn-outline {
+    background: var(--surface);
+    color: var(--text);
+    border: 1.5px solid var(--accent-shadow);
+    box-shadow: 0 3px 0 var(--accent);
+  }
+
+  .btn-outline:hover {
+    background: var(--marker-yellow-soft);
+    border-color: var(--accent-shadow);
+    color: var(--text);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 0 var(--accent-shadow);
+  }
+
+  .btn-outline:active {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 var(--accent-shadow);
+  }
+
+  .theme-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px; height: 38px;
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    box-shadow: 0 2px 0 var(--border);
+    border-radius: var(--radius-sm);
+    color: var(--text);
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform .12s ease, box-shadow .12s ease, border-color .15s ease;
+  }
+
+  .theme-toggle:hover {
+    border-color: var(--border-strong);
+    background: var(--surface2);
+    transform: translateY(-1px);
+    box-shadow: 0 3px 0 var(--border-strong);
+  }
+
+  .theme-toggle:active {
+    transform: translateY(1px);
+    box-shadow: 0 1px 0 var(--border-strong);
+  }
+
+  .hamburger {
+    display: none;
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    box-shadow: 0 2px 0 var(--border);
+    border-radius: var(--radius-sm);
+    width: 38px; height: 38px;
+    color: var(--hamburger-color);
+    font-size: 1.25rem;
+    cursor: pointer;
+  }
+
+  /* ── HERO (framed retro paper sheet) ── */
+  .hero {
+    position: relative;
+    z-index: 1;
+    min-height: calc(100vh - 2rem);
+    max-width: 1220px;
+    margin: 5.5rem auto 2.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 4.25rem 3.5rem 3.5rem;
+    background: var(--panel);
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-panel);
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 5px;
+    background: linear-gradient(90deg, var(--accent) 0%, var(--accent) 34%, var(--accent2) 34%, var(--accent2) 67%, var(--accent3) 67%, var(--accent3) 100%);
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: .45rem;
+    padding: .32rem .75rem;
+    border: 1px dashed var(--marker-yellow-border);
+    border-radius: 4px;
+    background: var(--marker-yellow);
+    color: var(--marker-ink);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: .74rem;
+    font-weight: 600;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+    width: fit-content;
+    position: relative;
+    z-index: 2;
+  }
+
+  .hero h1 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: clamp(2.4rem, 6vw, 4.65rem);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -0.038em;
+    max-width: 14ch;
+    color: var(--text);
+    margin-bottom: 1.4rem;
+    text-wrap: balance;
+    position: relative;
+    z-index: 2;
+  }
+
+  .hero h1 span {
+    background: linear-gradient(transparent 8%, var(--accent2-wash) 8%, var(--accent2-wash) 93%, transparent 93%);
+    color: var(--accent2);
+    -webkit-text-fill-color: var(--accent2);
+    padding: 0 0.14em;
+    border-radius: 5px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+
+  .hero-sub {
+    color: var(--text-soft);
+    font-size: 1.05rem;
+    font-weight: 500;
+    max-width: 56ch;
+    line-height: 1.7;
+    margin-bottom: 2.2rem;
+    position: relative;
+    z-index: 2;
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: .9rem;
+    flex-wrap: wrap;
+    margin-bottom: 3rem;
+    position: relative;
+    z-index: 2;
+  }
+
+  .hero-actions .btn {
+    padding: .8rem 1.65rem;
+    font-size: .95rem;
+  }
+
+  .hero-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(120px, 1fr));
+    gap: 1.25rem;
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-card);
+    padding: 1.4rem 1.8rem;
+    max-width: 780px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .stat {
+    display: flex;
+    flex-direction: column;
+    gap: .25rem;
+    padding-left: .9rem;
+    border-left: 1.5px solid var(--border);
+  }
+
+  .stat:first-child {
+    padding-left: 0;
+    border-left: none;
+  }
+
+  .stat-val {
+    font-family: 'IBM Plex Mono', monospace;
+    font-variant-numeric: tabular-nums;
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: var(--text);
+    background: none;
+    -webkit-text-fill-color: var(--text);
+    letter-spacing: -0.02em;
+  }
+
+  .stat-label {
+    color: var(--muted);
+    font-size: .72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .05em;
+  }
+
+  /* soft botanical/retro backdrop accent replacing neon blob */
+  .blob-container {
+    position: absolute;
+    right: -6%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: min(460px, 42vw);
+    height: min(460px, 42vw);
+    pointer-events: none;
+    opacity: var(--blob-opacity);
+    filter: saturate(0.45) contrast(0.95);
+    z-index: 1;
+  }
+
+  .blob-svg {
+    width: 100%;
+    height: 100%;
+    animation: blobRotate 26s linear infinite;
+  }
+
+  @keyframes blobRotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  /* ── SECTION COMMON ── */
+  section {
+    position: relative;
+    z-index: 1;
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 5rem 2.5rem;
+  }
+
+  .section-label {
+    display: inline-block;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: .74rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    color: var(--marker-ink);
+    background: var(--marker-yellow);
+    padding: 0.18rem 0.55rem;
+    border-radius: 3px;
+    margin-bottom: .9rem;
+  }
+
+  .section-title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: clamp(1.85rem, 3.6vw, 2.65rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+    color: var(--text);
+    margin-bottom: .9rem;
+    text-wrap: balance;
+  }
+
+  .section-sub {
+    color: var(--muted);
+    max-width: 58ch;
+    line-height: 1.65;
+    font-size: .98rem;
+    font-weight: 500;
+  }
+
+  /* ── PARTNERS ── */
+  .partners {
+    position: relative;
+    z-index: 1;
+    padding: 2.25rem 2.5rem;
+    background: var(--bg2);
+    border-top: 1.5px solid var(--border);
+    border-bottom: 1.5px solid var(--border);
+  }
+
+  .partners-label {
+    text-align: center;
+    color: var(--muted);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: .75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    margin-bottom: 1.5rem;
+  }
+
+  .partners-logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.25rem;
+    flex-wrap: wrap;
+    max-width: 1120px;
+    margin: 0 auto;
+  }
+
+  .partner-logo {
+    color: var(--partners-color);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 700;
+    font-size: .92rem;
+    letter-spacing: -0.01em;
+    padding: 0.45rem 0.9rem;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    transition: color .15s ease, border-color .15s ease, background-color .15s ease;
+  }
+
+  .partner-logo:hover {
+    color: var(--partners-hover);
+    background: var(--surface);
+    border-color: var(--border-strong);
+  }
+
+  /* ── SERVICES ── */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 1.35rem;
+    margin-top: 2.5rem;
+  }
+
+  .service-card {
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-card);
+    padding: 1.75rem;
+    transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .service-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: var(--accent3);
+    opacity: 0;
+    transition: opacity .15s ease;
+  }
+
+  .service-card:hover::before { opacity: 1; }
+
+  .service-card:hover {
+    background: var(--surface);
+    border-color: var(--border-strong);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-card-hover);
+  }
+
+  .service-icon {
+    width: 48px; height: 48px;
+    border-radius: var(--radius-sm);
+    border: 1.5px solid var(--border);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.35rem;
+    margin-bottom: 1.15rem;
+    background: var(--surface2) !important;
+  }
+
+  .service-card h3 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.06rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--text);
+    margin-bottom: .55rem;
+  }
+
+  .service-card p {
+    color: var(--muted);
+    font-size: .89rem;
+    line-height: 1.62;
+  }
+
+  /* ── AGENT SECTION (white window panel + purple top tab stripe) ── */
+  #agents {
+    padding-top: 1rem;
+  }
+
+  .agent-section {
+    background: var(--surface);
+    border-radius: var(--radius-lg);
+    border: 1.5px solid var(--border);
+    border-top: 4px solid var(--accent3);
+    box-shadow: var(--shadow-panel);
+    padding: 3rem;
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 2.75rem;
+    align-items: center;
+    transition: border-color .2s ease;
+  }
+
+  .agent-highlight {
+    display: flex;
+    gap: .95rem;
+    align-items: flex-start;
+    padding: 1.1rem 1.2rem;
+    background: var(--marker-yellow-soft);
+    border: 1.5px solid var(--marker-yellow-border);
+    border-radius: var(--radius-sm);
+    margin-bottom: .9rem;
+  }
+
+  .agent-highlight .emoji { font-size: 1.35rem; flex-shrink: 0; }
+
+  .agent-highlight h4 {
+    font-size: .92rem;
+    font-weight: 800;
+    color: var(--text);
+    margin-bottom: .22rem;
+  }
+
+  .agent-highlight p { color: var(--text-soft); font-size: .85rem; line-height: 1.55; }
+
+  .agent-highlight strong {
+    color: var(--marker-ink) !important;
+    background: var(--marker-yellow);
+    padding: 0 0.28em;
+    border-radius: 3px;
+    font-weight: 800;
+  }
+
+  .commission-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: .4rem;
+    padding: .35rem .8rem;
+    background: var(--marker-yellow);
+    border: 1px solid var(--marker-yellow-border);
+    border-radius: var(--radius-sm);
+    color: var(--marker-ink);
+    font-size: .82rem;
+    font-weight: 700;
+  }
+
+  /* Agent Calculator inline-styled elements override */
+  .agent-section > div:last-child > div {
+    background: var(--panel) !important;
+    border: 1.5px solid var(--border) !important;
+    border-radius: var(--radius-md) !important;
+    box-shadow: var(--shadow-card);
+  }
+
+  .agent-section > div:last-child h3 {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.02em;
+    color: var(--text);
+  }
+
+  .agent-section > div:last-child label {
+    font-weight: 600 !important;
+    color: var(--text-soft) !important;
+  }
+
+  .agent-section input[type="range"] {
+    accent-color: var(--accent) !important;
+    cursor: pointer;
+  }
+
+  #cbtVal, #projectVal {
+    font-family: 'IBM Plex Mono', monospace;
+    font-weight: 700;
+    color: var(--text);
+  }
+
+  .agent-section > div:last-child > div > div:last-child {
+    background: var(--surface) !important;
+    border: 1.5px solid var(--accent-shadow) !important;
+    border-radius: var(--radius-sm) !important;
+    box-shadow: 0 3px 0 var(--accent);
+  }
+
+  #earningsVal {
+    font-family: 'IBM Plex Mono', monospace !important;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700 !important;
+    background: linear-gradient(transparent 14%, var(--marker-yellow) 14%, var(--marker-yellow) 92%, transparent 92%) !important;
+    -webkit-background-clip: border-box !important;
+    -webkit-text-fill-color: var(--marker-ink) !important;
+    background-clip: border-box !important;
+    color: var(--marker-ink) !important;
+    display: inline-block;
+    padding: 0 0.25em;
+    border-radius: 3px;
+  }
+
+  /* ── HOW IT WORKS ── */
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.35rem;
+    margin-top: 2.5rem;
+    position: relative;
+  }
+
+  .step {
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-card);
+    text-align: left;
+    padding: 1.75rem 1.5rem;
+    transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+  }
+
+  .step:hover {
+    transform: translateY(-2px);
+    border-color: var(--border-strong);
+    box-shadow: var(--shadow-card-hover);
+  }
+
+  .step-num {
+    width: 44px; height: 44px;
+    border-radius: var(--radius-sm);
+    background: var(--accent);
+    color: var(--accent-ink);
+    border: 1.5px solid var(--accent-shadow);
+    box-shadow: 0 3px 0 var(--accent-shadow);
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'IBM Plex Mono', monospace;
+    font-weight: 700;
+    font-size: 1.05rem;
+    margin: 0 0 1.15rem;
+  }
+
+  .step h3 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.02rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--text);
+    margin-bottom: .45rem;
+  }
+
+  .step p { color: var(--muted); font-size: .875rem; line-height: 1.6; }
+
+  /* ── CONTACT ── */
+  .contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.35rem;
+    margin-top: 2.5rem;
+  }
+
+  .contact-card {
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-card);
+    padding: 1.85rem;
+    text-align: center;
+    transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+  }
+
+  .contact-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--border-strong);
+    box-shadow: var(--shadow-card-hover);
+  }
+
+  .contact-card .icon {
+    width: 50px; height: 50px;
+    border-radius: var(--radius-sm);
+    border: 1.5px solid var(--border);
+    background: var(--surface2) !important;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.3rem;
+    margin: 0 auto 1rem;
+  }
+
+  .contact-card h4 {
+    font-size: 1.02rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--text);
+    margin-bottom: .45rem;
+  }
+
+  .contact-card p { color: var(--muted); font-size: .86rem; line-height: 1.55; margin-bottom: 1.15rem; }
+
+  .wa-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .45rem;
+    padding: .55rem 1.05rem;
+    border-radius: var(--radius-sm);
+    background: var(--green);
+    color: #fff;
+    border: 1.5px solid var(--green-shadow);
+    box-shadow: 0 3px 0 var(--green-shadow);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: .78rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform .12s ease, box-shadow .12s ease, background-color .15s ease;
+  }
+
+  .wa-link:hover {
+    background: #358c38;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 0 var(--green-shadow);
+  }
+
+  .wa-link:active {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 var(--green-shadow);
+  }
+
+  /* ── CTA STRIP ── */
+  .cta-strip {
+    position: relative;
+    z-index: 1;
+    max-width: 1140px;
+    margin: 1rem auto 4rem;
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-top: 4px solid var(--accent);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-panel);
+    padding: 3.5rem 2.5rem;
+    text-align: center;
+  }
+
+  .cta-strip h2 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: clamp(1.65rem, 3.2vw, 2.35rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    color: var(--text);
+    margin-bottom: .85rem;
+    text-wrap: balance;
+  }
+
+  .cta-strip p {
+    color: var(--muted);
+    font-weight: 500;
+    margin-bottom: 1.85rem;
+    max-width: 52ch;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    position: relative; z-index: 1;
+    background: var(--bg2);
+    border-top: 1.5px solid var(--border);
+    padding: 3.25rem 2.5rem 2rem;
+  }
+
+  .footer-grid {
+    max-width: 1140px;
+    margin: 0 auto 2.5rem;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 2.5rem;
+  }
+
+  .footer-brand p { color: var(--muted); font-size: .88rem; line-height: 1.65; margin-top: .85rem; max-width: 32ch; }
+
+  .footer-col h4 {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: .74rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    color: var(--text);
+    margin-bottom: .95rem;
+  }
+
+  .footer-col ul { list-style: none; }
+  .footer-col li { margin-bottom: .5rem; }
+  .footer-col a {
+    color: var(--muted-link);
+    text-decoration: none;
+    font-size: .875rem;
+    font-weight: 500;
+    transition: color .15s ease;
+  }
+  .footer-col a:hover { color: var(--text); text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+
+  .footer-bottom {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: .8rem;
+    font-weight: 500;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  /* ── AUTH MODAL (retro OS dialog) ── */
+  .modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    background: var(--overlay-bg);
+    backdrop-filter: blur(4px);
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+  }
+
+  .modal-overlay.active { display: flex; }
+
+  .modal {
+    background: var(--surface3);
+    border: 1.5px solid var(--border-strong);
+    border-top: 4px solid var(--accent3);
+    border-radius: var(--radius-lg);
+    box-shadow: 0 8px 0 rgba(21, 23, 26, 0.14), 0 24px 60px rgba(21, 23, 26, 0.25);
+    width: 100%;
+    max-width: 470px;
+    padding: 2.25rem;
+    position: relative;
+    animation: modalIn .2s ease;
+  }
+
+  @keyframes modalIn {
+    from { opacity: 0; transform: scale(.97) translateY(14px); }
+    to { opacity: 1; transform: scale(1) translateY(0); }
+  }
+
+  .modal-close {
+    position: absolute;
+    top: 1rem; right: 1rem;
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    box-shadow: 0 2px 0 var(--border);
+    color: var(--text);
+    width: 32px; height: 32px;
+    border-radius: var(--radius-sm);
+    font-size: .85rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    transition: all .15s ease;
+  }
+
+  .modal-close:hover { background: var(--surface2); border-color: var(--border-strong); }
+
+  .modal-logo {
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .modal-logo .icon {
+    width: 40px; height: 40px;
+    background: var(--accent);
+    border: 2px solid var(--logo-border);
+    box-shadow: 2px 3px 0 var(--logo-shadow), 0 0 0 3px var(--logo-ring);
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1rem;
+    flex-shrink: 0;
+  }
+
+  .modal-logo span {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 800;
+    font-size: 1.15rem;
+    letter-spacing: -0.025em;
+    color: var(--text);
+  }
+
+  .modal h2 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.55rem;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    color: var(--text);
+    margin-bottom: .35rem;
+  }
+
+  .modal-sub { color: var(--muted); font-size: .88rem; margin-bottom: 1.5rem; }
+
+  .tabs {
+    display: flex;
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: .25rem;
+    margin-bottom: 1.4rem;
+  }
+
+  .tab {
+    flex: 1;
+    padding: .55rem;
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-size: .875rem;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all .15s ease;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  .tab.active {
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: 0 1px 0 var(--border);
+    font-weight: 700;
+  }
+
+  .form-group { margin-bottom: .9rem; }
+
+  .form-group label {
+    display: block;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: .72rem;
+    font-weight: 600;
+    color: var(--text-soft);
+    margin-bottom: .35rem;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+  }
+
+  .form-group input, .form-group select {
+    width: 100%;
+    padding: .72rem .9rem;
+    background: var(--input-bg);
+    border: 1.5px solid var(--input-border);
+    border-radius: var(--radius-sm);
+    color: var(--input-text);
+    font-size: .9rem;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    outline: none;
+    transition: border-color .15s ease, box-shadow .15s ease;
+  }
+
+  .form-group input:focus, .form-group select:focus {
+    border-color: var(--accent2);
+    box-shadow: 0 0 0 3px var(--accent2-wash);
+  }
+
+  .form-group select option { background: var(--surface); color: var(--text); }
+
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: .85rem; }
+
+  .form-submit {
+    width: 100%;
+    padding: .85rem;
+    background: var(--accent);
+    color: var(--accent-ink);
+    border: 1.5px solid var(--accent-shadow);
+    box-shadow: 0 3px 0 var(--accent-shadow);
+    border-radius: var(--radius-sm);
+    font-size: .95rem;
+    font-weight: 800;
+    cursor: pointer;
+    transition: transform .12s ease, box-shadow .12s ease, background-color .15s ease;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    margin-top: .5rem;
+  }
+
+  .form-submit:hover {
+    background: var(--accent-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 0 var(--accent-shadow);
+  }
+
+  .form-submit:active {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 var(--accent-shadow);
+  }
+
+  .divider {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin: 1.15rem 0;
+    color: var(--muted);
+    font-size: .78rem;
+  }
+
+  .divider::before, .divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  .social-btns { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
+
+  .social-btn {
+    padding: .65rem;
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    box-shadow: 0 2px 0 var(--border);
+    border-radius: var(--radius-sm);
+    color: var(--text);
+    font-size: .82rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .15s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .4rem;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  .social-btn:hover { background: var(--surface2); border-color: var(--border-strong); }
+
+  .modal-footer {
+    text-align: center;
+    margin-top: 1.15rem;
+    font-size: .82rem;
+    color: var(--muted);
+  }
+
+  .modal-footer a {
+    color: var(--accent2);
+    text-decoration: underline;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  /* ── CHATBOT (retro OS assistant card) ── */
+  .chat-btn {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    z-index: 150;
+    width: 58px; height: 58px;
+    border-radius: var(--radius-md);
+    background: var(--accent);
+    border: 1.5px solid var(--accent-shadow);
+    box-shadow: 0 4px 0 var(--accent-shadow), 0 12px 24px rgba(21, 23, 26, 0.16);
+    color: var(--accent-ink);
+    font-size: 1.35rem;
+    cursor: pointer;
+    transition: transform .12s ease, box-shadow .12s ease, background-color .15s ease;
+    display: flex; align-items: center; justify-content: center;
+  }
+
+  .chat-btn:hover {
+    background: var(--accent-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0 var(--accent-shadow), 0 16px 28px rgba(21, 23, 26, 0.18);
+  }
+
+  .chat-btn:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 var(--accent-shadow);
+  }
+
+  .chat-btn .pulse {
+    display: none;
+  }
+
+  .chatbox {
+    display: none;
+    position: fixed;
+    bottom: 5.75rem;
+    right: 1.5rem;
+    z-index: 150;
+    width: 350px;
+    background: var(--surface3);
+    border: 1.5px solid var(--border-strong);
+    border-top: 4px solid var(--accent3);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: 0 8px 0 rgba(21, 23, 26, 0.12), 0 20px 50px rgba(21, 23, 26, 0.2);
+    animation: slideUp .2s ease;
+  }
+
+  @keyframes slideUp {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .chatbox.active { display: flex; flex-direction: column; }
+
+  .chat-header {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    padding: .9rem 1.15rem;
+    background: var(--surface);
+    border-bottom: 1.5px solid var(--border);
+  }
+
+  .chat-avatar {
+    width: 38px; height: 38px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: var(--accent);
+    border: 2px solid var(--logo-border);
+    box-shadow: 1px 2px 0 var(--logo-shadow);
+    display: flex; align-items: center; justify-content: center;
+    font-size: .95rem;
+    flex-shrink: 0;
+  }
+
+  .chat-header-info { flex: 1; }
+  .chat-header-info h4 { font-size: .92rem; font-weight: 800; color: var(--text); }
+  .chat-header-info span { color: var(--green); font-family: 'IBM Plex Mono', monospace; font-size: .72rem; font-weight: 600; }
+
+  .chat-messages {
+    flex: 1;
+    padding: 1rem;
+    max-height: 290px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: .7rem;
+    background: var(--panel);
+  }
+
+  .chat-messages::-webkit-scrollbar { width: 6px; }
+  .chat-messages::-webkit-scrollbar-track { background: transparent; }
+  .chat-messages::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 3px; }
+
+  .chat-msg {
+    max-width: 84%;
+    padding: .65rem .85rem;
+    border-radius: var(--radius-sm);
+    font-size: .84rem;
+    line-height: 1.5;
+  }
+
+  .chat-msg.bot {
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    box-shadow: 0 2px 0 rgba(21, 23, 26, 0.06);
+    align-self: flex-start;
+  }
+
+  .chat-msg.user {
+    background: var(--accent2);
+    color: #fff;
+    border: 1px solid #1d4ed8;
+    box-shadow: 0 2px 0 #1e40af;
+    align-self: flex-end;
+    font-weight: 500;
+  }
+
+  .chat-quick {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem;
+    padding: .65rem 1rem .4rem;
+    background: var(--panel);
+    border-top: 1px solid var(--border);
+  }
+
+  .chat-quick-btn {
+    padding: .3rem .62rem;
+    border: 1px solid var(--border-strong);
+    border-radius: 4px;
+    background: var(--surface);
+    color: var(--text);
+    font-size: .72rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .15s ease;
+    white-space: nowrap;
+  }
+
+  .chat-quick-btn:hover {
+    background: var(--marker-yellow);
+    border-color: var(--accent-shadow);
+  }
+
+  .chat-input-row {
+    display: flex;
+    gap: .5rem;
+    padding: .75rem 1rem;
+    background: var(--surface);
+    border-top: 1.5px solid var(--border);
+  }
+
+  .chat-input {
+    flex: 1;
+    padding: .55rem .8rem;
+    background: var(--chat-input-bg);
+    border: 1.5px solid var(--input-border);
+    border-radius: var(--radius-sm);
+    color: var(--text);
+    font-size: .84rem;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    outline: none;
+  }
+
+  .chat-input::placeholder { color: var(--muted); }
+  .chat-input:focus { border-color: var(--accent2); }
+
+  .chat-send {
+    width: 38px; height: 38px;
+    border-radius: var(--radius-sm);
+    background: var(--accent);
+    border: 1.5px solid var(--accent-shadow);
+    box-shadow: 0 2px 0 var(--accent-shadow);
+    color: var(--accent-ink);
+    font-size: .9rem;
+    font-weight: 800;
+    cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    transition: all .12s ease;
+  }
+
+  .chat-send:hover { background: var(--accent-hover); }
+
+  /* toast */
+  .toast {
+    display: none;
+    position: fixed;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 300;
+    background: var(--green);
+    color: #fff;
+    border: 1.5px solid var(--green-shadow);
+    box-shadow: 0 4px 0 rgba(21, 23, 26, 0.2);
+    padding: .7rem 1.35rem;
+    border-radius: var(--radius-sm);
+    font-size: .875rem;
+    font-weight: 700;
+    animation: fadeInUp .2s ease;
+  }
+
+  .toast.show { display: block; }
+
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translate(-50%, 10px); }
+    to { opacity: 1; transform: translate(-50%, 0); }
+  }
+
+  /* mobile nav */
+  .mobile-menu {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 99;
+    background: var(--panel);
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.75rem;
+  }
+
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a { color: var(--text); text-decoration: none; font-size: 1.25rem; font-weight: 800; }
+  .mobile-menu-close {
+    position: absolute; top: 1.25rem; right: 1.25rem;
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    box-shadow: 0 2px 0 var(--border);
+    border-radius: var(--radius-sm);
+    width: 40px; height: 40px;
+    color: var(--text); font-size: 1.25rem; cursor: pointer;
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    .hero {
+      margin: 5rem 1.25rem 2rem;
+      padding: 3.25rem 2rem 2.5rem;
+    }
+    .hero-stats {
+      grid-template-columns: repeat(2, 1fr);
+      max-width: 100%;
+    }
+    .stat:nth-child(3) {
+      padding-left: 0;
+      border-left: none;
+    }
+    .agent-section {
+      grid-template-columns: 1fr;
+      padding: 2.25rem;
+    }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .cta-strip { margin: 1rem 1.25rem 3rem; }
+  }
+
+  @media (max-width: 768px) {
+    nav { padding: .75rem 1.25rem; }
+    .nav-links { display: none; }
+    .hamburger { display: flex; align-items: center; justify-content: center; }
+    .nav-cta .btn-ghost { display: none; }
+    .blob-container { display: none; }
+    .hero {
+      text-align: center;
+      min-height: auto;
+      padding: 2.75rem 1.35rem 2.25rem;
+    }
+    .hero-badge { margin-left: auto; margin-right: auto; }
+    .hero h1 { margin-left: auto; margin-right: auto; }
+    .hero-sub { margin-left: auto; margin-right: auto; }
+    .hero-actions { justify-content: center; }
+    .hero-stats { text-align: left; }
+    section { padding: 3.5rem 1.25rem; }
+    .agent-section { padding: 1.5rem; }
+    .footer-grid { grid-template-columns: 1fr; gap: 1.75rem; }
+    .form-row { grid-template-columns: 1fr; }
+    .chatbox { width: calc(100vw - 2rem); right: 1rem; bottom: 5rem; }
+    .modal { max-width: 100%; margin: .5rem; padding: 1.75rem; }
+    .chat-btn { right: 1rem; bottom: 1rem; }
+    .section-sub { max-width: 100%; }
+  }
+
+  /* scroll animation (zero-latency visibility safety) */
+  .reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity .45s cubic-bezier(0.16, 1, 0.3, 1), transform .45s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .blob-svg { animation: none; }
+    .reveal { opacity: 1; transform: none; transition: none; }
+    * { transition-duration: 0.01ms !important; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Background Canvas -->
+<canvas id="bg-canvas"></canvas>
+
+<!-- Nav -->
+<nav>
+  <div class="logo">
+    <!-- Replace src below with any custom external logo URL anytime -->
+    <div class="logo-icon"><img src="/assets/images/learncast-logo.jpg" alt="LearnCast Hub logo"></div>
+    <span>LearnCast<span style="color:var(--accent)">Hub</span></span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#agents">Agents</a></li>
+    <li><a href="#how">How It Works</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-cta">
+    <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" title="Toggle theme">🌙</button>
+    <button class="btn btn-primary" onclick="openModal()">Get Started</button>
+    <button class="hamburger" onclick="toggleMenu()">☰</button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-menu-close" onclick="toggleMenu()">✕</button>
+  <a href="#services" onclick="toggleMenu()">Services</a>
+  <a href="#agents" onclick="toggleMenu()">Agents</a>
+  <a href="#how" onclick="toggleMenu()">How It Works</a>
+  <a href="#contact" onclick="toggleMenu()">Contact</a>
+  <button class="btn btn-primary" onclick="toggleMenu(); openModal()">Get Started</button>
+</div>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="blob-container" aria-hidden="true">
+    <svg class="blob-svg" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="blobG1" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#f97316" stop-opacity=".9"/>
+          <stop offset="40%" stop-color="#7c3aed" stop-opacity=".7"/>
+          <stop offset="100%" stop-color="#06b6d4" stop-opacity=".3"/>
+        </radialGradient>
+        <radialGradient id="blobG2" cx="30%" cy="40%" r="60%">
+          <stop offset="0%" stop-color="#7c3aed" stop-opacity=".8"/>
+          <stop offset="100%" stop-color="#f97316" stop-opacity=".2"/>
+        </radialGradient>
+        <filter id="blur1">
+          <feGaussianBlur in="SourceGraphic" stdDeviation="8"/>
+        </filter>
+      </defs>
+      <ellipse cx="250" cy="230" rx="180" ry="160" fill="url(#blobG1)" opacity=".8" filter="url(#blur1)">
+        <animate attributeName="rx" values="180;160;190;170;180" dur="8s" repeatCount="indefinite"/>
+        <animate attributeName="ry" values="160;180;150;175;160" dur="7s" repeatCount="indefinite"/>
+        <animate attributeName="cx" values="250;240;260;245;250" dur="9s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="260" cy="300" rx="140" ry="120" fill="url(#blobG2)" opacity=".6" filter="url(#blur1)">
+        <animate attributeName="rx" values="140;160;130;150;140" dur="6s" repeatCount="indefinite"/>
+        <animate attributeName="ry" values="120;110;135;115;120" dur="8s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="300;320;290;310;300" dur="7s" repeatCount="indefinite"/>
+      </ellipse>
+      <!-- 3D highlight -->
+      <ellipse cx="200" cy="180" rx="80" ry="60" fill="white" opacity=".07" filter="url(#blur1)">
+        <animate attributeName="rx" values="80;95;70;85;80" dur="5s" repeatCount="indefinite"/>
+      </ellipse>
+    </svg>
+  </div>
+
+  <div class="hero-badge reveal">✦ Nigeria's #1 Academic Research Partner</div>
+
+  <h1 class="reveal">Empower Your <span>Academic</span> Research</h1>
+
+  <p class="hero-sub reveal">
+    Expert academic research assistance from undergraduate to PhD level — project proposals, complete projects from Chapter 1 to Chapter 5, project data analysis, assignments, data entry, and website development — trusted by students across Nigeria.
+  </p>
+
+  <div class="hero-actions reveal">
+    <button class="btn btn-primary" onclick="openModal()">🚀 Get Started Free</button>
+    <a href="#services" class="btn btn-outline">Explore Services</a>
+  </div>
+
+  <div class="hero-stats reveal">
+    <div class="stat">
+      <span class="stat-val">+3,000</span>
+      <span class="stat-label">Students Assisted</span>
+    </div>
+    <div class="stat">
+      <span class="stat-val">+700</span>
+      <span class="stat-label">Projects Completed</span>
+    </div>
+    <div class="stat">
+      <span class="stat-val">+150</span>
+      <span class="stat-label">Active Agents</span>
+    </div>
+    <div class="stat">
+      <span class="stat-val">+57</span>
+      <span class="stat-label">Partner Schools</span>
+    </div>
+  </div>
+</section>
+
+<!-- Partners -->
+<div class="partners" style="position:relative;z-index:1;">
+  <p class="partners-label">Trusted across The Polytechnic, Ibadan, polytechnics, colleges of education &amp; universities in Nigeria</p>
+  <div class="partners-logos">
+    <span class="partner-logo">🏛 The Polytechnic, Ibadan</span>
+    <span class="partner-logo">🏛 UNILAG</span>
+    <span class="partner-logo">🏛 UI Ibadan</span>
+    <span class="partner-logo">🏛 OAU Ile-Ife</span>
+    <span class="partner-logo">🏛 UNIBEN</span>
+    <span class="partner-logo">🏛 LASU</span>
+    <span class="partner-logo">🏛 AAUA</span>
+    <span class="partner-logo">🏛 Polytechnics Nationwide</span>
+    <span class="partner-logo">🏛 Colleges of Education Nationwide</span>
+  </div>
+  <p style="text-align:center;color:var(--muted);font-size:.88rem;max-width:68ch;margin:1.35rem auto 0;line-height:1.6;">
+    Helping students at The Polytechnic, Ibadan, polytechnics, colleges of education, and universities across Nigeria with project writing, proposals, data analysis, assignments, and academic research.
+    <a href="#contact" style="color:var(--accent2);font-weight:700;text-decoration:underline;text-underline-offset:3px;white-space:nowrap;">Contact us →</a>
+  </p>
+</div>
+
+<!-- Services -->
+<section id="services">
+  <p class="section-label reveal">What We Offer</p>
+  <h2 class="section-title reveal">Our Core Services</h2>
+  <p class="section-sub reveal">Dedicated academic research assistance from undergraduate to PhD level — covering proposals, full Chapter 1 to Chapter 5 projects, data analysis, assignments, plus data entry and website development.</p>
+
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <div class="service-icon" style="background:rgba(249,115,22,.12);color:#f97316;">📄</div>
+      <h3>Project Proposal Writing</h3>
+      <p>Well-structured research proposals with clear problem statements, objectives, research questions, hypotheses, methodology, and proper referencing — ready for supervisor approval.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon" style="background:rgba(124,58,237,.12);color:#7c3aed;">📝</div>
+      <h3>Full Project Writing (Chapter 1 – 5)</h3>
+      <p>Complete project, dissertation, and thesis writing from Chapter 1 through Chapter 5 — introduction, literature review, methodology, data presentation, summary, conclusion, and recommendations.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon" style="background:rgba(249,115,22,.12);color:#f97316;">📊</div>
+      <h3>Project Data Analysis</h3>
+      <p>Accurate statistical analysis for academic projects using SPSS, Excel, and R — hypothesis testing, regression, correlation, ANOVA, and clear interpretation with tables and charts.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon" style="background:rgba(6,182,212,.12);color:#06b6d4;">📚</div>
+      <h3>Assignments &amp; Research Assistance</h3>
+      <p>Reliable academic help with coursework assignments, term papers, seminar write-ups, literature reviews, and research tasks from undergraduate (ND/HND/BSc) to Masters and PhD level.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon" style="background:rgba(124,58,237,.12);color:#7c3aed;">⌨️</div>
+      <h3>Data Entry Services</h3>
+      <p>Accurate and fast data entry for students, researchers, businesses, and institutions. Questionnaire coding, spreadsheet formatting, database population, and document digitization.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon" style="background:rgba(6,182,212,.12);color:#06b6d4;">🌐</div>
+      <h3>Website Development</h3>
+      <p>Professional school, portfolio, and business websites built to your specifications — responsive, fast, and functional with modern design.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon" style="background:rgba(16,185,129,.12);color:#10b981;">🤝</div>
+      <h3>Agent Partnership Program</h3>
+      <p>Join our network and earn commissions by referring clients. Up to 10% on website development referrals and ₦5,000 per project or research student referred.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Agent Section -->
+<section id="agents" style="padding-top:0;">
+  <div class="agent-section reveal">
+    <div>
+      <p class="section-label">For Agents</p>
+      <h2 class="section-title">Earn While You Refer</h2>
+      <p style="color:var(--muted);font-size:.9rem;line-height:1.65;margin-bottom:1.75rem;">
+        Partner with LearnCast Hub and earn real income by connecting students, researchers, and businesses with our services. No upfront cost — just refer and earn.
+      </p>
+
+      <div class="agent-highlight">
+        <span class="emoji">💰</span>
+        <div>
+          <h4>Website Development Referral</h4>
+          <p>Earn <strong style="color:var(--accent)">10% commission</strong> for every school, brand, or business you bring that needs a website built.</p>
+        </div>
+      </div>
+
+      <div class="agent-highlight">
+        <span class="emoji">📚</span>
+        <div>
+          <h4>Project &amp; Research Referral</h4>
+          <p>Earn <strong style="color:var(--accent)">₦5,000 flat</strong> for every student you refer who needs proposal, Chapter 1–5 project, or research writing assistance.</p>
+        </div>
+      </div>
+
+      <div style="display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.5rem;">
+        <a href="https://wa.me/2349011105681" target="_blank" class="btn btn-primary">💬 Join as Agent</a>
+        <button class="btn btn-ghost" onclick="openModal()">Create Account</button>
+      </div>
+    </div>
+
+    <div>
+      <div style="background:var(--surface2);border:1px solid var(--border);border-radius:20px;padding:2rem;">
+        <h3 style="font-family:'Space Grotesk',sans-serif;font-size:1.1rem;font-weight:700;margin-bottom:1.25rem;">💸 Agent Earnings Calculator</h3>
+        <div style="margin-bottom:1rem;">
+          <label style="font-size:.78rem;color:var(--muted);display:block;margin-bottom:.4rem;">Website Referrals per Month</label>
+          <input type="range" id="cbtSlider" min="0" max="20" value="3" style="width:100%;accent-color:var(--accent);" oninput="calcEarnings()">
+          <div style="display:flex;justify-content:space-between;font-size:.75rem;color:var(--muted)"><span>0</span><span id="cbtVal">3</span><span>20</span></div>
+        </div>
+        <div style="margin-bottom:1.5rem;">
+          <label style="font-size:.78rem;color:var(--muted);display:block;margin-bottom:.4rem;">Project Students per Month</label>
+          <input type="range" id="projectSlider" min="0" max="30" value="5" style="width:100%;accent-color:var(--accent);" oninput="calcEarnings()">
+          <div style="display:flex;justify-content:space-between;font-size:.75rem;color:var(--muted)"><span>0</span><span id="projectVal">5</span><span>30</span></div>
+        </div>
+        <div style="background:rgba(249,115,22,.08);border:1px solid rgba(249,115,22,.2);border-radius:14px;padding:1.25rem;text-align:center;">
+          <div style="font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:.5rem;">Estimated Monthly Earnings</div>
+          <div id="earningsVal" style="font-family:'Space Grotesk',sans-serif;font-size:2rem;font-weight:700;background:var(--grad1);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">₦49,000</div>
+          <div style="font-size:.75rem;color:var(--muted);margin-top:.25rem;">*Estimate based on avg website deal ₦80k</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- How It Works -->
+<section id="how">
+  <div style="text-align:center;margin-bottom:1rem;">
+    <p class="section-label reveal">Process</p>
+    <h2 class="section-title reveal">How It Works</h2>
+    <p class="section-sub reveal" style="margin:0 auto;">Simple, fast, and transparent from request to delivery.</p>
+  </div>
+
+  <div class="steps">
+    <div class="step reveal">
+      <div class="step-num">1</div>
+      <h3>Create Your Account</h3>
+      <p>Sign up in under 2 minutes as a student, researcher, business, or agent. No upfront payment required.</p>
+    </div>
+    <div class="step reveal">
+      <div class="step-num">2</div>
+      <h3>Choose Your Service</h3>
+      <p>Select what you need — project proposal, Chapter 1–5 writing, data analysis, assignment, data entry, or website development.</p>
+    </div>
+    <div class="step reveal">
+      <div class="step-num">3</div>
+      <h3>Contact &amp; Discuss</h3>
+      <p>Chat directly with our team on WhatsApp. Share your topic, department, or brief and get a clear quote.</p>
+    </div>
+    <div class="step reveal">
+      <div class="step-num">4</div>
+      <h3>Get Results</h3>
+      <p>We deliver well-researched academic work, clean data analysis, and modern websites on time — while agents earn commissions.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div style="text-align:center;">
+    <p class="section-label reveal">Contact Us</p>
+    <h2 class="section-title reveal">Reach Out Anytime</h2>
+    <p class="section-sub reveal" style="margin:0 auto 0;">Students from The Polytechnic, Ibadan, polytechnics, colleges of education, and universities across Nigeria — connect with us on WhatsApp for fast, direct support.</p>
+  </div>
+
+  <div class="contact-grid">
+    <div class="contact-card reveal">
+      <div class="icon" style="background:rgba(16,185,129,.12);color:#10b981;">📝</div>
+      <h4>Projects, Proposals &amp; Research</h4>
+      <p>For undergraduate (ND/HND/BSc), Masters, and PhD students needing proposals, Chapter 1–5 projects, data analysis, or assignments.</p>
+      <a href="https://wa.me/2347059173318?text=Hello%2C%20I%20need%20help%20with%20my%20academic%20project%20and%20research." target="_blank" class="wa-link">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.122 1.532 5.852L.057 23.986l6.266-1.445A11.937 11.937 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-1.96 0-3.797-.527-5.376-1.443l-.385-.228-3.984.918.953-3.877-.25-.4A9.803 9.803 0 012.182 12C2.182 6.587 6.587 2.182 12 2.182S21.818 6.587 21.818 12c0 5.414-4.405 9.818-9.818 9.818z"/></svg>
+        +234 705 917 3318
+      </a>
+    </div>
+    <div class="contact-card reveal">
+      <div class="icon" style="background:rgba(124,58,237,.12);color:#7c3aed;">🌐</div>
+      <h4>Data Entry &amp; Web Development</h4>
+      <p>For students, researchers, and businesses needing fast data entry, spreadsheet formatting, or custom website development.</p>
+      <a href="https://wa.me/2349011105681?text=Hello%2C%20I%20am%20interested%20in%20data%20entry%20or%20website%20development%20services." target="_blank" class="wa-link">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.122 1.532 5.852L.057 23.986l6.266-1.445A11.937 11.937 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-1.96 0-3.797-.527-5.376-1.443l-.385-.228-3.984.918.953-3.877-.25-.4A9.803 9.803 0 012.182 12C2.182 6.587 6.587 2.182 12 2.182S21.818 6.587 21.818 12c0 5.414-4.405 9.818-9.818 9.818z"/></svg>
+        +234 901 110 5681
+      </a>
+    </div>
+    <div class="contact-card reveal">
+      <div class="icon" style="background:rgba(249,115,22,.12);color:#f97316;">🤝</div>
+      <h4>Agent Inquiries</h4>
+      <p>Want to join our agent network and start earning commissions? Get in touch to discuss the partnership.</p>
+      <a href="https://wa.me/2349011105681?text=Hello%2C%20I%20want%20to%20become%20an%20agent%20and%20learn%20about%20the%20referral%20program." target="_blank" class="wa-link">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.122 1.532 5.852L.057 23.986l6.266-1.445A11.937 11.937 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-1.96 0-3.797-.527-5.376-1.443l-.385-.228-3.984.918.953-3.877-.25-.4A9.803 9.803 0 012.182 12C2.182 6.587 6.587 2.182 12 2.182S21.818 6.587 21.818 12c0 5.414-4.405 9.818-9.818 9.818z"/></svg>
+        +234 901 110 5681
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Strip -->
+<div class="cta-strip">
+  <h2 class="reveal">Ready to Complete Your Research with Confidence?</h2>
+  <p class="reveal">Join 3,000+ students from undergraduate to PhD level who trust LearnCast Hub for proposals, Chapter 1–5 projects, data analysis, and assignments.</p>
+  <div style="display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;" class="reveal">
+    <button class="btn btn-primary" onclick="openModal()">🚀 Create Free Account</button>
+    <a href="https://wa.me/2347059173318" target="_blank" class="btn btn-ghost">💬 Chat on WhatsApp</a>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo">
+        <div class="logo-icon"><img src="/assets/images/learncast-logo.jpg" alt="LearnCast Hub logo"></div>
+        <span>LearnCast<span style="color:var(--accent)">Hub</span></span>
+      </div>
+      <p>Nigeria's trusted academic research partner — helping students across universities, polytechnics, and colleges of education from proposal to Chapter 5.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">Project Proposals</a></li>
+        <li><a href="#services">Chapter 1–5 Projects</a></li>
+        <li><a href="#services">Data Analysis</a></li>
+        <li><a href="#services">Assignments &amp; Research</a></li>
+        <li><a href="#services">Data Entry</a></li>
+        <li><a href="#services">Website Development</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#agents">Agent Program</a></li>
+        <li><a href="#how">How It Works</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="https://wa.me/2347059173318" target="_blank">📱 +234 705 917 3318</a></li>
+        <li><a href="https://wa.me/2349011105681" target="_blank">📱 +234 901 110 5681</a></li>
+        <li><a href="#">📧 info@learncasthub.ng</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 LearnCast Hub. All rights reserved.</span>
+    <span style="color:var(--muted);">Made with ❤️ in Nigeria</span>
+  </div>
+</footer>
+
+<!-- Auth Modal -->
+<div class="modal-overlay" id="authModal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-logo">
+      <div class="icon"><img src="/assets/images/learncast-logo.jpg" alt="LearnCast Hub logo"></div>
+      <span>LearnCastHub</span>
+    </div>
+    <h2>Create Your Account</h2>
+    <p class="modal-sub">Join thousands of students and institutions on LearnCast Hub.</p>
+
+    <!-- Signup Form -->
+      <div class="form-row">
+        <div class="form-group">
+          <label>First Name</label>
+          <input type="text" placeholder="First name" id="signFirst">
+        </div>
+        <div class="form-group">
+          <label>Last Name</label>
+          <input type="text" placeholder="Last name" id="signLast">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" placeholder="you@example.com" id="signEmail">
+      </div>
+      <div class="form-group">
+        <label>Phone Number</label>
+        <input type="tel" placeholder="+234 800 000 0000" id="signPhone">
+      </div>
+      <div class="form-group">
+        <label>I am a…</label>
+        <select id="signRole">
+          <option value="">Select your role</option>
+          <option value="student">Student (Proposal / Project / Assignment)</option>
+          <option value="researcher">Researcher (MSc / PhD / Data Analysis)</option>
+          <option value="agent">Agent (Referral Partner)</option>
+          <option value="business">Business (Data Entry / Website)</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" placeholder="Create a strong password" id="signPass">
+      </div>
+      <button class="form-submit" onclick="handleSignup()">Create Account →</button>
+      <div style="font-size:.75rem;color:var(--muted);text-align:center;margin-top:.75rem;">
+        By signing up you agree to our <a href="#" style="color:var(--accent);">Terms of Service</a> & <a href="#" style="color:var(--accent);">Privacy Policy</a>
+      </div>
+    </div>
+
+
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast"></div>
+
+<!-- Chat Button -->
+<button class="chat-btn" id="chatToggle" onclick="toggleChat()" title="Chat with us">
+  <span class="pulse"></span>
+  💬
+</button>
+
+<!-- Chatbox -->
+<div class="chatbox" id="chatbox">
+  <div class="chat-header">
+    <div class="chat-avatar"><img src="/assets/images/learncast-logo.jpg" alt="LearnCast Support"></div>
+    <div class="chat-header-info">
+      <h4>LearnCast Support</h4>
+      <span>● Online now</span>
+    </div>
+    <button onclick="toggleChat()" style="background:none;border:none;color:var(--muted);cursor:pointer;font-size:1rem;">✕</button>
+  </div>
+  <div class="chat-messages" id="chatMessages">
+    <div class="chat-msg bot">👋 Hi there! I'm the LearnCast Hub assistant. How can I help you today?</div>
+    <div class="chat-msg bot">You can ask me about our services, fees, or how to get started.</div>
+  </div>
+  <div class="chat-quick" id="quickBtns">
+    <button class="chat-quick-btn" onclick="quickAsk('Project proposal writing')">📄 Proposals</button>
+    <button class="chat-quick-btn" onclick="quickAsk('Chapter 1 to 5 project writing')">📝 Chapter 1–5</button>
+    <button class="chat-quick-btn" onclick="quickAsk('Project data analysis service')">📊 Data Analysis</button>
+    <button class="chat-quick-btn" onclick="quickAsk('Assignment and research help')">📚 Assignments</button>
+    <button class="chat-quick-btn" onclick="quickAsk('Website development service')">🌐 Website Dev</button>
+    <button class="chat-quick-btn" onclick="quickAsk('Become an agent')">🤝 Agent Program</button>
+  </div>
+  <div class="chat-input-row">
+    <input class="chat-input" id="chatInput" placeholder="Type your message…" onkeydown="if(event.key==='Enter')sendChat()">
+    <button class="chat-send" onclick="sendChat()">➤</button>
+  </div>
+</div>
+
+<script>
+// ── Theme Toggle ──
+function applyTheme(mode) {
+  const html = document.documentElement;
+  const isDark = mode === 'dark';
+  html.classList.toggle('dark-mode', isDark);
+  html.classList.toggle('light-mode', !isDark);
+  html.setAttribute('data-theme', isDark ? 'dark' : 'light');
+  const btn = document.getElementById('themeToggle');
+  if (btn) {
+    btn.textContent = isDark ? '☀️' : '🌙';
+    btn.title = isDark ? 'Switch to light mode' : 'Switch to dark mode';
+    btn.setAttribute('aria-label', btn.title);
+  }
+  updateNavBg();
+}
+
+function toggleTheme() {
+  const isDark = !document.documentElement.classList.contains('dark-mode');
+  const mode = isDark ? 'dark' : 'light';
+  applyTheme(mode);
+  localStorage.setItem('lch-theme', mode);
+}
+
+function updateNavBg() {
+  document.querySelector('nav').classList.toggle('scrolled', window.scrollY > 50);
+}
+
+// Restore saved theme (default to signature sage-olive light mode)
+(function initTheme() {
+  const saved = localStorage.getItem('lch-theme');
+  applyTheme(saved === 'dark' ? 'dark' : 'light');
+})();
+
+// ── Canvas Background ──
+const canvas = document.getElementById('bg-canvas');
+const ctx = canvas.getContext('2d');
+let particles = [];
+
+function resizeCanvas() {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+}
+
+resizeCanvas();
+window.addEventListener('resize', resizeCanvas);
+
+class Particle {
+  constructor() {
+    this.reset();
+  }
+  reset() {
+    this.x = Math.random() * canvas.width;
+    this.y = Math.random() * canvas.height;
+    this.size = Math.random() * 1.5 + .3;
+    this.speedX = (Math.random() - .5) * .3;
+    this.speedY = (Math.random() - .5) * .3;
+    this.opacity = Math.random() * .4 + .05;
+    this.color = Math.random() > .5 ? '#f97316' : '#7c3aed';
+  }
+  update() {
+    this.x += this.speedX;
+    this.y += this.speedY;
+    if (this.x < 0 || this.x > canvas.width || this.y < 0 || this.y > canvas.height) this.reset();
+  }
+  draw() {
+    ctx.beginPath();
+    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+    ctx.fillStyle = this.color;
+    ctx.globalAlpha = this.opacity;
+    ctx.fill();
+    ctx.globalAlpha = 1;
+  }
+}
+
+for (let i = 0; i < 120; i++) particles.push(new Particle());
+
+function animateParticles() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  particles.forEach(p => { p.update(); p.draw(); });
+  // Draw subtle connecting lines
+  for (let i = 0; i < particles.length; i++) {
+    for (let j = i + 1; j < particles.length; j++) {
+      const dx = particles[i].x - particles[j].x;
+      const dy = particles[i].y - particles[j].y;
+      const dist = Math.sqrt(dx * dx + dy * dy);
+      if (dist < 80) {
+        ctx.beginPath();
+        ctx.moveTo(particles[i].x, particles[i].y);
+        ctx.lineTo(particles[j].x, particles[j].y);
+        ctx.strokeStyle = 'rgba(249,115,22,' + (.08 * (1 - dist / 80)) + ')';
+        ctx.lineWidth = .5;
+        ctx.stroke();
+      }
+    }
+  }
+  requestAnimationFrame(animateParticles);
+}
+animateParticles();
+
+// ── Scroll Reveal ──
+const reveals = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => e.target.classList.add('visible'), i * 80);
+    }
+  });
+}, { threshold: 0.1 });
+reveals.forEach(el => observer.observe(el));
+
+// ── Modal ──
+function openModal() {
+  document.getElementById('authModal').classList.add('active');
+}
+
+function closeModal() {
+  document.getElementById('authModal').classList.remove('active');
+}
+
+document.getElementById('authModal').addEventListener('click', function(e) {
+  if (e.target === this) closeModal();
+});
+
+function handleSignup() {
+  const first = document.getElementById('signFirst').value;
+  const last = document.getElementById('signLast').value;
+  const email = document.getElementById('signEmail').value;
+  const phone = document.getElementById('signPhone').value;
+  const role = document.getElementById('signRole').value;
+  const pass = document.getElementById('signPass').value;
+  if (!first || !last || !email || !phone || !role || !pass) {
+    showToast('⚠️ Please fill in all fields', 'error');
+    return;
+  }
+  closeModal();
+  showToast('🎉 Account created! Redirecting to WhatsApp...');
+
+  // Build message with all info and send to +2349011105681
+  setTimeout(() => {
+    const waMsg = `Hello, I just signed up on LearnCast Hub.
+
+👤 Name: ${first} ${last}
+📧 Email: ${email}
+📞 Phone: ${phone}
+🎯 Role: ${role}
+
+Please assist me with my request.`;
+    window.open(`https://wa.me/2349011105681?text=${encodeURIComponent(waMsg)}`, '_blank');
+  }, 1500);
+}
+
+// ── Toast ──
+function showToast(msg, type) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.style.background = type === 'error' ? '#ef4444' : '#10b981';
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 3000);
+}
+
+// ── Mobile Menu ──
+function toggleMenu() {
+  document.getElementById('mobileMenu').classList.toggle('open');
+}
+
+// ── Agent Calculator ──
+function calcEarnings() {
+  const cbt = parseInt(document.getElementById('cbtSlider').value);
+  const proj = parseInt(document.getElementById('projectSlider').value);
+  document.getElementById('cbtVal').textContent = cbt;
+  document.getElementById('projectVal').textContent = proj;
+  const cbtEarning = cbt * 80000 * 0.10;
+  const projEarning = proj * 5000;
+  const total = cbtEarning + projEarning;
+  document.getElementById('earningsVal').textContent = '₦' + total.toLocaleString('en-NG');
+}
+
+// ── Chatbot ──
+const botResponses = {
+  'proposal': {
+    text: '📄 We write clear, supervisor-ready project proposals with problem statements, objectives, research questions, hypotheses, and methodology (ND/HND/BSc to PhD).\n📱 +234 705 917 3318',
+    wa: '2347059173318',
+    msg: 'Hello, I need help writing my project proposal.'
+  },
+  'project': {
+    text: '📝 We write complete academic projects from Chapter 1 to Chapter 5 across undergraduate (ND/HND/BSc), MSc, and PhD levels. Pricing starts from ₦15,000 for undergraduate.\n📱 +234 705 917 3318',
+    wa: '2347059173318',
+    msg: 'Hello, I need help with Chapter 1 to 5 project writing.'
+  },
+  'assignment': {
+    text: '📚 We assist students from universities, polytechnics (including The Polytechnic, Ibadan), and colleges of education nationwide with assignments, term papers, and research tasks.\n📱 +234 705 917 3318',
+    wa: '2347059173318',
+    msg: 'Hello, I need help with my academic assignment or research.'
+  },
+  'website': {
+    text: '🌐 We build responsive, fast, modern websites for schools, portfolios, and businesses. Reach out to discuss your project:\n📱 +234 901 110 5681',
+    wa: '2349011105681',
+    msg: 'Hello, I am interested in website development services.'
+  },
+  'agent': {
+    text: '🤝 As an agent, earn 10% commission on website development referrals and ₦5,000 flat per project/research student referred. Contact us to get started:\n📱 +234 901 110 5681',
+    wa: '2349011105681',
+    msg: 'Hello, I want to become a LearnCast Hub agent.'
+  },
+  'data': {
+    text: '📊 We handle SPSS, Excel, and R project data analysis with clear tables, charts, and interpretation — plus accurate data entry services.\n📱 +234 705 917 3318',
+    wa: '2347059173318',
+    msg: 'Hello, I need project data analysis or data entry services.'
+  },
+  'fee': {
+    text: '💰 Pricing depends on your level and scope. Undergraduate projects from ₦15,000 | MSc from ₦35,000 | PhD from ₦70,000. Proposals, assignments, data analysis, and websites are quoted clearly on WhatsApp!',
+    wa: null
+  },
+  'default': {
+    text: 'I\'d love to help! For detailed academic research assistance, reach out directly on WhatsApp:\n\n📱 Projects & Research: +234 705 917 3318\n📱 Websites & Agents: +234 901 110 5681',
+    wa: '2347059173318',
+    msg: 'Hello, I have a question about LearnCast Hub academic research services.'
+  }
+};
+
+function getBotResponse(msg) {
+  const lower = msg.toLowerCase();
+  if (lower.includes('proposal')) return botResponses.proposal;
+  if (lower.includes('assignment') || lower.includes('homework') || lower.includes('term paper') || lower.includes('seminar') || lower.includes('essay')) return botResponses.assignment;
+  if (lower.includes('data') || lower.includes('spss') || lower.includes('analysis') || lower.includes('excel') || lower.includes('entry')) return botResponses.data;
+  if (lower.includes('project') || lower.includes('chapter') || lower.includes('research') || lower.includes('thesis') || lower.includes('dissertation') || lower.includes('write') || lower.includes('phd') || lower.includes('msc') || lower.includes('undergraduate')) return botResponses.project;
+  if (lower.includes('website') || lower.includes('web dev') || lower.includes('site')) return botResponses.website;
+  if (lower.includes('agent') || lower.includes('referral') || lower.includes('commission') || lower.includes('earn')) return botResponses.agent;
+  if (lower.includes('fee') || lower.includes('price') || lower.includes('cost') || lower.includes('how much') || lower.includes('pay')) return botResponses.fee;
+  return botResponses.default;
+}
+
+function addChatMsg(text, type) {
+  const msgs = document.getElementById('chatMessages');
+  const div = document.createElement('div');
+  div.className = `chat-msg ${type}`;
+  const lines = String(text).split('\n');
+  lines.forEach((line, idx) => {
+    if (idx > 0) div.appendChild(document.createElement('br'));
+    div.appendChild(document.createTextNode(line));
+  });
+  msgs.appendChild(div);
+  msgs.scrollTop = msgs.scrollHeight;
+}
+
+function addWaBtn(waNum, waMsg) {
+  const msgs = document.getElementById('chatMessages');
+  const btn = document.createElement('a');
+  btn.href = `https://wa.me/${waNum}?text=${encodeURIComponent(waMsg)}`;
+  btn.target = '_blank';
+  btn.className = 'wa-link';
+  btn.style.cssText = 'margin:0 1rem .5rem;font-size:.78rem;';
+  btn.innerHTML = '💬 Chat on WhatsApp →';
+  msgs.appendChild(btn);
+  msgs.scrollTop = msgs.scrollHeight;
+}
+
+function sendChat() {
+  const input = document.getElementById('chatInput');
+  const msg = input.value.trim();
+  if (!msg) return;
+  addChatMsg(msg, 'user');
+  input.value = '';
+  document.getElementById('quickBtns').style.display = 'none';
+  setTimeout(() => {
+    const resp = getBotResponse(msg);
+    addChatMsg(resp.text, 'bot');
+    if (resp.wa) addWaBtn(resp.wa, resp.msg);
+  }, 700);
+}
+
+function quickAsk(q) {
+  document.getElementById('chatInput').value = q;
+  sendChat();
+}
+
+function toggleChat() {
+  const box = document.getElementById('chatbox');
+  box.classList.toggle('active');
+}
+
+// ── Nav scroll ──
+window.addEventListener('scroll', updateNavBg);
+</script>
+</body>
+</html>
